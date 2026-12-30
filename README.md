@@ -1,4 +1,7 @@
-# x11-ascii-wallpaper
+# wallpaper
+
+ machine learning starter code to begin with
+
 
 A lightweight C++17 / X11 (`Xlib` + `Xft`) wallpaper host for **i3** (and other X11 WMs) that renders:
 - **`py` mode**: Live stdout frames from a Python script (`python3 -u <script.py>`) delimited by `---FRAME---`.
